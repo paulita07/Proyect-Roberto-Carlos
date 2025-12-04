@@ -1,0 +1,228 @@
+/* ---- Colores principales ---- */
+:root {
+  --miel: #f2b76b;
+  --miel-oscuro: #c48a3c;
+  --piloncillo: #6b3a1e;
+  --crema: #fff7e7;
+  --oscuro: #3a1d0e;
+  --blanco: #ffffff;
+}
+
+/* ---- Configuración general ---- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--crema);
+  color: var(--oscuro);
+}
+
+header {
+  background: linear-gradient(135deg, var(--piloncillo), var(--miel));
+  color: var(--blanco);
+  padding: 1.5rem 0;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: var(--blanco);
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: var(--miel-oscuro);
+}
+
+/* ---- Secciones ---- */
+.seccion {
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  background: var(--blanco);
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.seccion h2 {
+  color: var(--piloncillo);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-left: 8px solid var(--miel);
+  padding-left: 10px;
+}
+
+/* ---- CARRUSEL ---- */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 4px solid var(--miel);
+}
+
+.slides {
+  display: flex;
+  width: 500%;
+  animation: slide 200s infinite;
+}
+
+.slides img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background-color: #fff7e7;
+  padding: 8px;
+  border-radius: 15px;
+  border: 3px solid var(--miel);
+  box-sizing: border-box;
+}
+
+@keyframes slide {
+  0%   { transform: translateX(0%); }
+  20%  { transform: translateX(-100%); }
+  40%  { transform: translateX(-200%); }
+  60%  { transform: translateX(-300%); }
+  80%  { transform: translateX(-400%); }
+  100% { transform: translateX(0%); }
+}
+
+/* ---- Tarjetas ---- */
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  max-width: 260px;
+  background: var(--crema);
+  border-radius: 15px;
+  border: 3px solid var(--miel-oscuro);
+  padding-bottom: 1rem;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ---- Video ---- */
+.contenedor-video iframe {
+  width: 100%;
+  height: 400px;
+  border-radius: 15px;
+  border: 4px solid var(--miel);
+}
+
+/* ---- QR ---- */
+#qr img {
+  display: block;
+  margin: 0 auto;
+  border: 5px solid var(--miel);
+  border-radius: 10px;
+}
+
+/* ---- Mapa ---- */
+iframe {
+  border-radius: 15px;
+  border: 3px solid var(--miel-oscuro) !important;
+}
+
+/* ---- BOTÓN FLOTANTE WHATSAPP ---- */
+.btn-wsp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 30px;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+/* ---- CHATBOT ---- */
+.chatbot {
+  width: 100%;
+  max-width: 500px;
+  margin: 1rem auto;
+  background: var(--blanco);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+.chat-header {
+  background: var(--miel);
+  padding: 12px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.chat-body {
+  height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+  background: var(--crema);
+}
+
+.msg-user {
+  background: var(--miel-oscuro);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  text-align: right;
+  word-wrap: break-word;
+}
+
+.msg-bot {
+  background: var(--blanco);
+  color: var(--oscuro);
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  text-align: left;
+  word-wrap: break-word;
+}
+
+#chatInput {
+  width: 100%;
+  border: none;
+  padding: 12px;
+  border-top: 1px solid #ddd;
+  outline: none;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
